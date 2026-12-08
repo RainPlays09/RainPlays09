@@ -1,17 +1,34 @@
-<div align="center">
-  <image src="https://github.com/RainPlays09.png?size=200"/>
-  <h3>hi, i'm Kaito-kun!</h3>
-  <h5>just a normal boy finding his way in life by doing some random things (•˕ •マⳊ</h5>
+<p align="center">
+  <image src="https://github.com/RainPlays09.png?size=200"/>  
+</p>
 
-  <div>
-    <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Expo/expo3.svg"/>
-    <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/React/react3.svg"/>
-    <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/ReactNative/reactnative3.svg"/>
-    <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html3.svg"/>
-    <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/CSS/css3.svg"/>
-    <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Javascript/javascript3.svg"/>
-    <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/ViteJS/vitejs3.svg"/>
-    <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript3.svg"/>
-    <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/SQLite/sqlite3.svg"/>
-  </div>
-</div>
+<h1 align="center">hi, i'm Kaito-kun!</h1>
+  
+<p align="center">
+  <strong>just a normal boy finding his way in life by doing some random things (•˕ •マⳊ</strong>
+</p>
+
+<p align="center">
+  <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Expo/expo3.svg"/>
+  <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/React/react3.svg"/>
+  <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/ReactNative/reactnative3.svg"/>
+  <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html3.svg"/>
+  <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/CSS/css3.svg"/>
+  <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Javascript/javascript3.svg"/>
+  <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/ViteJS/vitejs3.svg"/>
+  <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript3.svg"/>
+  <img height="20px" src="https://ziadoua.github.io/m3-Markdown-Badges/badges/SQLite/sqlite3.svg"/>
+</p>
+
+<p align="center">
+  <table align="center">
+    <tr>
+      <td>
+        <image src="https://github-readme-stats.shion.dev/api?username=RainPlays09&theme=transparent&hide_border=true&include_all_commits=false&count_private=false"/>
+        </td>
+      <td>
+        <img src="https://streak-stats.demolab.com/?user=RainPlays09&theme=transparent&hide_border=true"/>
+      </td>
+    </tr>
+  </table>
+</p>
