@@ -43,7 +43,9 @@
     <tbody>
       <tr>
         <td>
-          <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=rainplays09&count=1&footer=stats&accent_color=6888c8&loved_color=6888c8&logo_color=6888c8&theme=transparent"/>
+          <a href="https://www.last.fm/user/rainplays09">
+            <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=rainplays09&amp;theme=transparent&amp;count=2&amp;footer=stats&amp;accent_color=6888c8&amp;loved_color=6888c8&amp;logo_color=6888c8" alt="Last.fm recently played" width="400" />
+          </a>
         </td>
         </tr>
     </tbody>
