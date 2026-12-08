@@ -43,7 +43,7 @@
     <tbody>
       <tr>
         <td>
-          <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=rainplays09&count=1&theme=transparent&footer=stats&accent_color=6088c0&loved_color=6088c0&logo_color=6088c0"/>
+          <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=rainplays09&count=1&footer=stats&accent_color=6888c8&loved_color=6888c8&logo_color=6888c8&theme=transparent"/>
         </td>
         </tr>
     </tbody>
