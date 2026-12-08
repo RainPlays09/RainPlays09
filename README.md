@@ -32,3 +32,20 @@
     </tr>
   </table>
 </p>
+
+<p align="center">
+  <table align="center">
+    <thead>
+      <tr>
+        <th colspan="2">Last.fm Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=rainplays09&count=1&theme=transparent&footer=stats&accent_color=6088c0&loved_color=6088c0&logo_color=6088c0"/>
+        </td>
+        </tr>
+    </tbody>
+  </table>
+</p>
